@@ -1,0 +1,9 @@
+Depuis bientôt 40 ans, le Judo Club Athois organise chaque année une compétition internationale de judo (le grand prix) au sein du CEVA. Afin d'avoir une rentrée d'argent supplémentaire, une petite restauration est organisée. Afin qu'il n'y ait qu'un lieu où l'argent circule, une fonctionnement sur base de ticket a été mis en place. <br>
+Les consommateurs vont acheter des tickets à la caisse puis donnent ces tickets au bar en échange de boisson.<br>
+Pendant quelques années, la caisse se faisait de manière manuelle, ce qui avait comme conséquence qu'en fin de journée, les comptes étaient rarement juste.<br>
+A la suite d'un grand changement dans l'équipe qui s'occupe du Judo Club Athois et du grand prix, les ventes ont été plus suivies et les pertes financières plus rares.
+Depuis maintenant 5 ans, ce sont Jean-Claude et Nathalie qui s'occupent principalement de la caisse et qui utilisent des versions démos de différents logiciels de vente. L'utilisation de ces logiciels a été un grand pas en avant étant donné que depuis leur mise en place, les comptes en fin de journées sont plus précis et une estimation plus précises des stocks peut être faite d'une année sur l'autre. Le gros problèmes est que le logiciel actuellement utilisé (SmartCaisse) coûte assez cher si l'on souhaite une license à vie et la version démo ne dure que 1 mois. <br>
+Lors de chaque grand prix, il faut reconfigurer le logiciel et cela est assez complexe car l'interface n'est pas intuitive.<br>
+
+C'est pourquoi dans le cadre de mon travail de fin d'étude, je souhaite remédier à ses problèmes en amenant un logiciel dont nous serions les propriétaires, avec une interface de paramétrage simple, d'utilisation tout aussi simple et qui permet d'avoir des rapports sur les ventes tout aussi complet. De plus si ce logiciel peut-être non limité à Windows cela serait un plus.
+
