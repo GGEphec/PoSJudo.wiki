@@ -22,7 +22,8 @@ L'interface ressemblera à celle pour le fond de caisse mais avec des champs sup
 
 
 ### Une interface pour les rapports
-Cette interface doit permettre aux clients de voir l'ensemble des ventes et du chiffre d'affaires réalisé sur la journée. Une exportation des résultats dans un fichier excel pour des analyses plus poussées doit également être possible.
+Cette interface doit permettre aux clients de voir l'ensemble des ventes et du chiffre d'affaires réalisé sur la journée. Une exportation des résultats dans un fichier excel pour des analyses plus poussées doit également être possible.<br>
+La possibilité d'ajouter des notes sur la journée afin de garder une trace pour parfaire au mieux la gestion des stocks est également souhaitée.
 
 
 
