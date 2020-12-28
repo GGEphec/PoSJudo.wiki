@@ -1,0 +1,12 @@
+# Comparaison des différents langages
+- https://trace.tennessee.edu/cgi/viewcontent.cgi?referer=&httpsredir=1&article=1590&context=utk_chanhonoproj
+- https://readdive.com/top-5-object-oriented-programming-language/
+- https://www.valuecoders.com/blog/technology-and-apps/top-object-oriented-programming-languages-to-follow-in-2020/
+- https://www.reddit.com/r/learnprogramming/comments/uc4li/which_language_to_use_for_pos_system/
+- https://blog.axopen.com/2014/06/java-vs-php-creation-dune-application-web-site-web-en-2014/
+- https://www.wildcodeschool.com/fr-FR/blog/programmation-java-ou-php
+- https://maker.pro/custom/tutorial/which-programming-language-should-i-choose-graphics-and-guis
+- https://www.quora.com/Which-is-better-Java-or-Python-for-making-an-application-GUI-with-cool-look-and-feel
+- https://www.reddit.com/r/Python/comments/8ksxvt/is_python_good_for_creating_gui_application/
+- https://www.sololearn.com/Discuss/855936/which-is-the-best-programming-language-for-creating-gui-applications
+- https://stackoverflow.com/questions/389051/is-java-the-best-language-to-develop-cross-platform-gui-applications
