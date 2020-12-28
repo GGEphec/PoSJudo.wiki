@@ -1,0 +1,4 @@
+Dans le cadre de ma dernière année d'étude informatique au sein de l'EPHEC, je dois réaliser un TFE.
+Le sujet que j'ai choisi est une application Java que je souhaitait faire à mon propre compte dans un premier temps mais qui convient parfaitement pour mon travail de fin d'étude.
+
+L'objectif est d'arriver à un gestionnaire de vente qui soit simple pour l'utilisateur final mais qui permet également à des personnes maitrisants plus les nouvelles technologies d'avoir des statistiques suffisamment détaillées afin de pouvoir prédire les ventes lors des prochains événements organisés par le Judo Club Athois.
