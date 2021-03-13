@@ -5,3 +5,10 @@
 
 
 ## Explications
+### Table _commandes_
+Cette table contiendra toutes les commandes qui seront passées pendant l'événement.<br>
+- _idCommande_ : l'id de la commande, qui permettra que chaque commande passée soit unique
+- _heureCommande_ : le timestamp à laquelle la commande est validée, qui sera utile pour les statistiques et les rapports
+
+### Table _contenucommande_
+Cette table 
