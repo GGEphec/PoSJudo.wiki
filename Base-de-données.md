@@ -5,6 +5,7 @@
 
 
 ## Explications
+
 La base de données est divisée en deux parties.
 - Dans la première, on peut retrouver tout ce qui concerne les commandes des clients.
 - Dans la seconde, on peut retrouver tout ce qui concerne les mises en sécurité de l'argent.
@@ -44,3 +45,12 @@ Cette table va permettre de faire le lien entre les commandes et les produits. D
 
 
 ### La table Contenu sortie
+=======
+### Table _commandes_
+Cette table contiendra toutes les commandes qui seront passées pendant l'événement.<br>
+- _idCommande_ : l'id de la commande, qui permettra que chaque commande passée soit unique
+- _heureCommande_ : le timestamp à laquelle la commande est validée, qui sera utile pour les statistiques et les rapports
+
+### Table _contenucommande_
+Cette table 
+
