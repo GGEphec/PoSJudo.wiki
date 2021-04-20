@@ -39,18 +39,19 @@ Cette table va permettre de faire le lien entre les commandes et les produits. D
 ## Partie argent
 
 ### La table Sorties
-
+Cette table va contenir toutes les mises en sécuritées qui seront effectuées lors de l'événement. Dans cette table, on retrouve : 
+- L'_idSortie_ qui permet d'identifier de manière unique chaque mise en sécurité.
+- L'_heureSortie_ qui permet de savoir quand la mise en sécuritée à été effectuée.
+- Les _responsables_ qui sont les personnes qui ont fait la mise en sécuritée.
 
 ### La table Argent
-
+Cette table contient toutes les différentes formes d'argent les plus courantes. En passant des pièces de 1 centime aux billets de 100 euros. Dans cette table, on retrouve : 
+- L'_idArgent_ qui représente la valeur en centime de la somme, il sert d'identifiant unique.
+- La _valeurArgent_ qui représente la valeur en euro.
 
 ### La table Contenu sortie
-=======
-### Table _commandes_
-Cette table contiendra toutes les commandes qui seront passées pendant l'événement.<br>
-- _idCommande_ : l'id de la commande, qui permettra que chaque commande passée soit unique
-- _heureCommande_ : le timestamp à laquelle la commande est validée, qui sera utile pour les statistiques et les rapports
-
-### Table _contenucommande_
-Cette table 
+Cette table va permettre de faire le lien entre les sorties d'argent et le contenu physique de cette sortie. Dans cette table, on retrouve : 
+- L'_idSortie_ qui permet de savoir a quelle mise en sécurité on fait référence.
+- L'_idArgent_ qui permet de savoir quel type de pièces / billet a été sorti.
+- Le _nombreArgent_ qui permet de savoir combien de _idArgent_ a été sorti.
 
